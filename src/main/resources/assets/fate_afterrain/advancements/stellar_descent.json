@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "item": "fate_afterrain:ice_source_soul"
+    },
+    "title": {
+      "translate": "advancements.fate_afterrain.stellar_descent.title"
+    },
+    "description": {
+      "translate": "advancements.fate_afterrain.stellar_descent.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "background": "minecraft:textures/gui/advancements/backgrounds/end.png"
+  },
+  "criteria": {
+    "get_sword": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": ["fate_afterrain:ice_source_soul"]
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 100000000
+  }
+}

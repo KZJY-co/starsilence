@@ -1,0 +1,6 @@
+{
+  "parent": "item/handheld",
+  "textures": {
+    "layer0": "fate_afterrain:item/bing_ji_yuan_po_blocking"
+  }
+}
